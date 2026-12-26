@@ -1,0 +1,13 @@
+{
+  "itemGroup.chemcreate": "Example Mod Tab",
+  "block.chemcreate.example_block": "Example Block",
+  "item.chemcreate.example_item": "Example Item",
+
+  "chemcreate.configuration.title": "ChemCreate Configs",
+  "chemcreate.configuration.section.chemcreate.common.toml": "ChemCreate Configs",
+  "chemcreate.configuration.section.chemcreate.common.toml.title": "ChemCreate Configs",
+  "chemcreate.configuration.items": "Item List",
+  "chemcreate.configuration.logDirtBlock": "Log Dirt Block",
+  "chemcreate.configuration.magicNumberIntroduction": "Magic Number Text",
+  "chemcreate.configuration.magicNumber": "Magic Number"
+}
