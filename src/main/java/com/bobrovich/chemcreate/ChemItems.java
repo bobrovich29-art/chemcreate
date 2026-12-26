@@ -1,4 +1,4 @@
-com.bobrovich.chemcreate;
+package com.bobrovich.chemcreate;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
